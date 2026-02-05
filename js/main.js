@@ -12,7 +12,7 @@ document.addEventListener('DOMContentLoaded', function() {
         duration: 1000,
         easing: 'ease-out-cubic',
         once: true,
-        offset: 100,
+        offset: 200,
         delay: 50
     });
 
@@ -23,8 +23,10 @@ document.addEventListener('DOMContentLoaded', function() {
     initSmoothScroll();
     initParticles();
     initCounters();
+    initCountdownTimer();
     initFormValidation();
     initMobileMenu();
+    initMapInteraction();
 });
 
 // ========================================
@@ -280,7 +282,41 @@ function animateCounter(element) {
 }
 
 // ========================================
-// 9. FORM VALIDATION
+// 9. COUNTDOWN TIMER
+// ========================================
+
+function initCountdownTimer() {
+    const countdownElement = document.getElementById('countdown-timer');
+    if (!countdownElement) return;
+    
+    // Registration deadline: February 17, 2026, 23:59:59
+    const registrationDeadline = new Date('2026-02-17T23:59:59').getTime();
+    
+    function updateCountdown() {
+        const now = new Date().getTime();
+        const distance = registrationDeadline - now;
+        
+        if (distance < 0) {
+            countdownElement.textContent = 'Registration Closed';
+            countdownElement.style.color = '#ff4444';
+            return;
+        }
+        
+        const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+        
+        countdownElement.textContent = `${days}d ${hours}h ${minutes}m ${seconds}s left`;
+    }
+    
+    // Update immediately and then every second
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+}
+
+// ========================================
+// 10. FORM VALIDATION
 // ========================================
 
 function initFormValidation() {
@@ -316,7 +352,69 @@ function validateForm(form) {
 }
 
 // ========================================
-// 10. CARD INTERACTIONS
+// 11. MAP INTERACTION
+// ========================================
+
+function initMapInteraction() {
+    const mapContainer = document.querySelector('.location-map');
+    const mapIframe = document.querySelector('.map-iframe');
+    
+    if (mapContainer && mapIframe) {
+        // Add click handler to map container
+        mapContainer.addEventListener('click', function() {
+            window.open('https://maps.app.goo.gl/eEGAz1EjbAfpFHEr9', '_blank');
+        });
+        
+        // Add pointer cursor hint
+        mapContainer.style.cursor = 'pointer';
+        
+        // Prevent iframe from blocking clicks initially
+        mapIframe.style.pointerEvents = 'none';
+        
+        // Enable interaction when hovering over iframe
+        mapContainer.addEventListener('mouseenter', function() {
+            mapIframe.style.pointerEvents = 'auto';
+        });
+        
+        // Add a visual overlay hint
+        const overlay = document.createElement('div');
+        overlay.className = 'map-overlay-hint';
+        overlay.innerHTML = '<i class="fas fa-external-link-alt"></i> Click to open in Google Maps';
+        overlay.style.cssText = `
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: rgba(177, 18, 38, 0.95);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            z-index: 10;
+            pointer-events: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+            transition: opacity 0.3s ease;
+        `;
+        
+        mapContainer.style.position = 'relative';
+        mapContainer.appendChild(overlay);
+        
+        // Show/hide overlay on hover
+        mapContainer.addEventListener('mouseenter', function() {
+            overlay.style.opacity = '1';
+        });
+        
+        mapContainer.addEventListener('mouseleave', function() {
+            overlay.style.opacity = '0.7';
+        });
+    }
+}
+
+//========================================
+// 12. CARD INTERACTIONS
 // ========================================
 
 // Track cards hover effect
@@ -342,7 +440,7 @@ document.querySelectorAll('.sdg-card').forEach(card => {
 });
 
 // ========================================
-// 11. TIMELINE ANIMATION
+// 13. TIMELINE ANIMATION
 // ========================================
 
 const timelineItems = document.querySelectorAll('.timeline-item');
@@ -372,7 +470,7 @@ timelineItems.forEach((item, index) => {
 });
 
 // ========================================
-// 12. LOADING ANIMATION
+// 14. LOADING ANIMATION
 // ========================================
 
 window.addEventListener('load', () => {
@@ -385,7 +483,7 @@ window.addEventListener('load', () => {
 });
 
 // ========================================
-// 13. CURSOR EFFECT (Optional Enhancement)
+// 15. CURSOR EFFECT (Optional Enhancement)
 // ========================================
 
 function initCursorEffect() {
@@ -433,7 +531,7 @@ function initCursorEffect() {
 // initCursorEffect();
 
 // ========================================
-// 14. KEYBOARD NAVIGATION
+// 16. KEYBOARD NAVIGATION
 // ========================================
 
 document.addEventListener('keydown', (e) => {
@@ -450,7 +548,7 @@ document.addEventListener('keydown', (e) => {
 });
 
 // ========================================
-// 15. UTILITY FUNCTIONS
+// 17. UTILITY FUNCTIONS
 // ========================================
 
 // Debounce function for performance
@@ -481,7 +579,7 @@ function throttle(func, limit) {
 }
 
 // ========================================
-// 16. PERFORMANCE OPTIMIZATIONS
+// 18. PERFORMANCE OPTIMIZATIONS
 // ========================================
 
 // Lazy load images when they come into view
@@ -502,7 +600,7 @@ if ('IntersectionObserver' in window) {
 }
 
 // ========================================
-// 17. ANALYTICS & TRACKING (Optional)
+// 19. ANALYTICS & TRACKING (Optional)
 // ========================================
 
 // Track button clicks
@@ -538,7 +636,7 @@ document.querySelectorAll('.section').forEach(section => {
 });
 
 // ========================================
-// 18. ERROR HANDLING
+// 20. ERROR HANDLING
 // ========================================
 
 window.addEventListener('error', (e) => {
@@ -547,7 +645,7 @@ window.addEventListener('error', (e) => {
 });
 
 // ========================================
-// 19. BROWSER COMPATIBILITY CHECKS
+// 21. BROWSER COMPATIBILITY CHECKS
 // ========================================
 
 function checkBrowserCompatibility() {
@@ -571,7 +669,7 @@ function checkBrowserCompatibility() {
 checkBrowserCompatibility();
 
 // ========================================
-// 20. EXPORT FOR TESTING (Optional)
+// 22. EXPORT FOR TESTING (Optional)
 // ========================================
 
 // If you want to test functions from console

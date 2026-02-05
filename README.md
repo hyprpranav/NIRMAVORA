@@ -35,9 +35,13 @@
 ### Event Highlights
 
 - **Date:** 19th February 2026
+- **Registration Deadline:** 17th February 2026
 - **Type:** Ideathon cum Hackathon
 - **Focus:** SDG-aligned Innovation
 - **Open to:** All Engineering Departments
+- **Team Size:** 3-4 Members
+- **Registration Fee:** ₹350 per head
+- **Prizes:** Exciting Cash Prizes
 - **Tracks:** 4 Innovation Paths
 
 ---

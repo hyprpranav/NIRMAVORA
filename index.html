@@ -41,6 +41,7 @@
                 <li><a href="#timeline" class="nav-link">Timeline</a></li>
                 <li><a href="#evaluation" class="nav-link">Evaluation</a></li>
                 <li><a href="#team" class="nav-link">Team</a></li>
+                <li><a href="#location" class="nav-link">Location</a></li>
                 <li><a href="#register" class="nav-link">Register</a></li>
                 <li><a href="#contact" class="nav-link">Contact</a></li>
                 <li><a href="#register" class="nav-link cta-btn">Register Now</a></li>
@@ -55,6 +56,21 @@
             <div class="hero-badge" data-aos="fade-down">
                 <i class="fas fa-trophy"></i> National Level Event
             </div>
+            <div class="hero-organizers" data-aos="fade-up" data-aos-delay="50">
+                <div class="organizer-departments">
+                    <span class="dept-badge"><i class="fas fa-building"></i> Department of Civil Engineering</span>
+                    <span class="dept-separator">×</span>
+                    <span class="dept-badge"><i class="fas fa-cogs"></i> Department of Mechanical Engineering</span>
+                </div>
+                <div class="organizer-clubs">
+                    <span class="club-name">ICI Sustainable Engineers Club</span>
+                    <span class="club-separator">×</span>
+                    <span class="club-name">Engineers Without Borders</span>
+                </div>
+                <div class="organizer-present">
+                    <span class="present-text"><i class="fas fa-hand-holding-heart"></i> Proudly Present</span>
+                </div>
+            </div>
             <h1 class="hero-title" data-aos="fade-up" data-aos-delay="100">
                 NIRMAVORA <span class="highlight">2K26</span>
             </h1>
@@ -64,30 +80,60 @@
             <p class="hero-description" data-aos="fade-up" data-aos-delay="300">
                 Nirmāṇa + ora → Creation • Construction • Engineering Excellence
             </p>
-            <div class="hero-info" data-aos="fade-up" data-aos-delay="400">
-                <div class="info-item">
-                    <i class="fas fa-calendar-alt"></i>
-                    <span>19th February 2026</span>
+            <div class="hero-event-info" data-aos="fade-up" data-aos-delay="350">
+                <div class="event-info-compact">
+                    <span class="info-label"><i class="fas fa-calendar-check"></i> Event:</span>
+                    <span class="info-value">19 Feb 2026</span>
                 </div>
+                <div class="event-info-compact">
+                    <span class="info-label"><i class="fas fa-hourglass-half"></i> Duration:</span>
+                    <span class="info-value">8-Hour Hackathon</span>
+                </div>
+                <div class="event-info-compact">
+                    <span class="info-label"><i class="fas fa-clock"></i> Register By:</span>
+                    <span class="info-value countdown-highlight">17 Feb 2026</span>
+                </div>
+                <div class="event-info-compact">
+                    <span class="info-label"><i class="fas fa-users"></i> Team:</span>
+                    <span class="info-value">3-4 Members</span>
+                </div>
+                <div class="event-info-compact">
+                    <span class="info-label"><i class="fas fa-rupee-sign"></i> Fee:</span>
+                    <span class="info-value">₹350/head</span>
+                </div>
+                <div class="event-info-compact">
+                    <span class="info-label"><i class="fas fa-trophy"></i> Prizes:</span>
+                    <span class="info-value prize-highlight">Exciting Cash Prizes</span>
+                </div>
+                <div class="event-info-compact">
+                    <span class="info-label"><i class="fas fa-phone"></i> Contact:</span>
+                    <span class="info-value">+91 99625 31002</span>
+                </div>
+            </div>
+            <div class="hero-info" data-aos="fade-up" data-aos-delay="400">
                 <div class="info-item">
                     <i class="fas fa-lightbulb"></i>
                     <span>Ideathon + Hackathon</span>
                 </div>
                 <div class="info-item">
-                    <i class="fas fa-users"></i>
+                    <i class="fas fa-globe"></i>
                     <span>All Departments Welcome</span>
                 </div>
             </div>
             <div class="hero-cta" data-aos="fade-up" data-aos-delay="500">
-                <a href="#register" class="btn btn-primary">
-                    <i class="fas fa-rocket"></i> Register Now
+                <a href="#register" class="btn btn-primary btn-with-countdown">
+                    <span class="btn-content">
+                        <i class="fas fa-rocket"></i>
+                        <span class="btn-text">Register Now</span>
+                    </span>
+                    <span class="btn-countdown" id="countdown-timer">Loading...</span>
                 </a>
                 <a href="#tracks" class="btn btn-secondary">
                     <i class="fas fa-route"></i> View Tracks
                 </a>
             </div>
             <div class="scroll-indicator" data-aos="fade-up" data-aos-delay="600">
-                <a href="#about">
+                <a href="#about" title="Scroll to About Section" aria-label="Scroll to About Section">
                     <i class="fas fa-chevron-down"></i>
                 </a>
             </div>
@@ -160,9 +206,9 @@
                             <p>SDGs Covered</p>
                         </div>
                         <div class="stat-card">
-                            <i class="fas fa-calendar-day"></i>
-                            <h3>1</h3>
-                            <p>Day Hackathon</p>
+                            <i class="fas fa-hourglass-half"></i>
+                            <h3>8</h3>
+                            <p>Hour Hackathon</p>
                         </div>
                         <div class="stat-card">
                             <i class="fas fa-award"></i>
@@ -395,8 +441,8 @@
                     </div>
                     <div class="timeline-content">
                         <h3>Phase 1: Registration</h3>
-                        <p>Teams register online via Google Form. Form your team (3-5 members) and submit your preliminary idea.</p>
-                        <span class="timeline-date">Open Now</span>
+                        <p>Teams register online via Google Form. Form your team (3-4 members) and submit your preliminary idea.</p>
+                        <span class="timeline-date">Deadline: 17th February 2026</span>
                     </div>
                 </div>
 
@@ -413,12 +459,12 @@
 
                 <div class="timeline-item" data-aos="fade-right">
                     <div class="timeline-icon">
-                        <i class="fas fa-filter"></i>
+                        <i class="fas fa-check-circle"></i>
                     </div>
                     <div class="timeline-content">
-                        <h3>Phase 3: Shortlisting</h3>
-                        <p>Expert panel reviews submissions. Top teams selected based on innovation, feasibility, and impact.</p>
-                        <span class="timeline-date">Pre-Event</span>
+                        <h3>Phase 3: Open Participation</h3>
+                        <p>All registered teams are welcome! Come prepared with your ideas, creativity, and enthusiasm ready to build.</p>
+                        <span class="timeline-date">Everyone Invited</span>
                     </div>
                 </div>
 
@@ -427,9 +473,9 @@
                         <i class="fas fa-code"></i>
                     </div>
                     <div class="timeline-content">
-                        <h3>Phase 4: Hackathon</h3>
-                        <p>Build, prototype, and develop your solution. Mentors available for guidance throughout the day.</p>
-                        <span class="timeline-date">19th February 2026</span>
+                        <h3>Phase 4: 8-Hour Hackathon</h3>
+                        <p>Build, prototype, and develop your solution from 9:30 AM to 5:30 PM. Mentors available for guidance throughout.</p>
+                        <span class="timeline-date">19th Feb 2026 | 9:30 AM - 5:30 PM</span>
                     </div>
                 </div>
 
@@ -439,8 +485,8 @@
                     </div>
                     <div class="timeline-content">
                         <h3>Phase 5: Final Presentation & Awards</h3>
-                        <p>Present your solution to the judging panel. Winners announced and prizes distributed.</p>
-                        <span class="timeline-date">Event Day Evening</span>
+                        <p>Present your solution to the judging panel. Winners announced and exciting cash prizes distributed.</p>
+                        <span class="timeline-date">19th Feb 2026 | 5:30 PM - 6:00 PM</span>
                     </div>
                 </div>
             </div>
@@ -457,7 +503,7 @@
             </div>
             <div class="evaluation-notice" data-aos="fade-up">
                 <i class="fas fa-balance-scale"></i>
-                <p><strong>Important:</strong> Same evaluation criteria applied to all tracks to ensure fairness. Prizes decided overall, not track-wise.</p>
+                <p><strong>Important:</strong> Same evaluation criteria applied to all tracks to ensure fairness. Exciting cash prizes awarded to top performers.</p>
             </div>
             <div class="criteria-grid">
                 <div class="criteria-card" data-aos="fade-up" data-aos-delay="100">
@@ -710,15 +756,34 @@
             </div>
             <div class="register-content">
                 <div class="register-info" data-aos="fade-right">
-                    <h3>Phase 1: Registration Open</h3>
-                    <p>Fill out the Google Form to register your team for NIRMAVORA 2K26. Make sure to provide accurate information about your team and preliminary project idea.</p>
+                    <h3>Registration Details</h3>
+                    <p>Fill out the Google Form to register your team for NIRMAVORA 2K26. Registration closes on <strong>17th February 2026</strong>.</p>
+                    
+                    <div class="register-highlights">
+                        <div class="highlight-item">
+                            <i class="fas fa-users"></i>
+                            <span><strong>Team Size:</strong> 3-4 Members</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-rupee-sign"></i>
+                            <span><strong>Registration Fee:</strong> ₹350 per head</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-trophy"></i>
+                            <span><strong>Prizes:</strong> Exciting Cash Prizes Await!</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-clock"></i>
+                            <span><strong>Deadline:</strong> 17th February 2026</span>
+                        </div>
+                    </div>
                     
                     <div class="register-steps">
                         <div class="step">
                             <span class="step-number">1</span>
                             <div>
                                 <h4>Form Your Team</h4>
-                                <p>3-5 members per team, mixed departments welcome</p>
+                                <p>3-4 members per team, mixed departments welcome</p>
                             </div>
                         </div>
                         <div class="step">
@@ -738,7 +803,7 @@
                     </div>
 
                     <div class="register-methods">
-                        <a href="https://forms.google.com/your-form-link" target="_blank" class="btn btn-primary btn-large">
+                        <a href="https://forms.google.com/your-form-link" target="_blank" rel="noopener" class="btn btn-primary btn-large">
                             <i class="fas fa-edit"></i> Register via Google Form
                         </a>
                         <div class="qr-section">
@@ -769,7 +834,8 @@
                         frameborder="0" 
                         marginheight="0" 
                         marginwidth="0"
-                        class="register-iframe">
+                        class="register-iframe"
+                        title="NIRMAVORA 2K26 Registration Form">
                         Loading…
                     </iframe>
                 </div>
@@ -792,7 +858,7 @@
                         <div class="venue-item">
                             <i class="fas fa-university"></i>
                             <div>
-                                <h4>[Your College Name]</h4>
+                                <h4>M.Kumarasamy College of Engineering</h4>
                                 <p>Department of Civil & Mechanical Engineering</p>
                             </div>
                         </div>
@@ -800,8 +866,8 @@
                             <i class="fas fa-map-marker-alt"></i>
                             <div>
                                 <h4>Address</h4>
-                                <p>[Your College Address]<br>
-                                [City, State - PIN Code]</p>
+                                <p>Karur - Trichy Main Road, Thalavapalayam<br>
+Karur, Tamil Nadu - 639113</p>
                             </div>
                         </div>
                         <div class="venue-item">
@@ -809,28 +875,36 @@
                             <div>
                                 <h4>Getting Here</h4>
                                 <p>
-                                    <strong>By Bus:</strong> Accessible via city buses from major stops<br>
-                                    <strong>By Train:</strong> Nearest railway station is [Station Name]<br>
-                                    <strong>By Metro:</strong> Walkable from [Metro Station Name]
+                                    <strong>By Bus:</strong> Take Bus No. 1 (Karur to Thalavapalayam route). Simply ask the conductor for M.Kumarasamy College of Engineering and they will drop you at the college.<br>
+                                    <strong>By Train:</strong> Nearest railway station is Karur (8 km)<br>
+                                    <strong>Landmark:</strong> Near Thalavapalayam on NH 44
                                 </p>
+                            </div>
+                        </div>
+                        <div class="venue-item">
+                            <i class="fas fa-map"></i>
+                            <div>
+                                <button class="btn btn-primary map-direction-btn" onclick="window.open('https://maps.app.goo.gl/eEGAz1EjbAfpFHEr9', '_blank')">
+                                    <i class="fas fa-directions"></i> Get Directions on Google Maps
+                                </button>
                             </div>
                         </div>
                     </div>
                 </div>
                 <div class="location-map" data-aos="fade-left">
                     <iframe 
-                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3151.8354345093703!2d144.9537353159042!3d-37.81720974201458!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad65d4c2b349649%3A0xb6899234e561db11!2sEnvato!5e0!3m2!1sen!2sin!4v1234567890123!5m2!1sen!2sin" 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.2697442467447!2d78.0462736!3d11.0542286!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3baa2c5940c36779%3A0x638aea1962e8ae96!2sM.Kumarasamy%20College%20of%20Engineering%2C%20Autonomous!5e1!3m2!1sen!2sin!4v1707126000000!5m2!1sen!2sin" 
                         width="100%" 
                         height="450" 
-                        style="border:0;" 
                         allowfullscreen="" 
                         loading="lazy" 
-                        referrerpolicy="no-referrer-when-downgrade"
-                        class="map-iframe">
+                        class="map-iframe"
+                        title="M.Kumarasamy College of Engineering Location Map"
+                        onclick="window.open('https://maps.app.goo.gl/eEGAz1EjbAfpFHEr9', '_blank')">
                     </iframe>
                     <p class="map-note">
-                        <i class="fas fa-info-circle"></i>
-                        Replace the iframe src with your college's Google Maps embed link
+                        <i class="fas fa-satellite"></i>
+                        Satellite View - Click on the map or the button above to open in Google Maps
                     </p>
                 </div>
             </div>
@@ -852,10 +926,7 @@
                     </div>
                     <h3>Email Us</h3>
                     <p>
-                        <a href="mailto:nirmavora2k26@college.edu">nirmavora2k26@college.edu</a>
-                    </p>
-                    <p>
-                        <a href="mailto:civil@college.edu">civil@college.edu</a>
+                        <a href="mailto:nirmavora2k26@gmail.com">nirmavora2k26@gmail.com</a>
                     </p>
                 </div>
 
@@ -865,10 +936,10 @@
                     </div>
                     <h3>Call Us</h3>
                     <p>
-                        <a href="tel:+919876543210">+91 98765 43210</a>
+                        <a href="tel:+919962531002">+91 99625 31002</a>
                     </p>
                     <p>
-                        <a href="tel:+919876543211">+91 98765 43211</a>
+                        <a href="tel:+917200776251">+91 72007 76251</a>
                     </p>
                 </div>
 
@@ -887,10 +958,10 @@
                     </div>
                     <h3>Follow Us</h3>
                     <div class="social-links">
-                        <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
-                        <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
-                        <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
-                        <a href="#" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.instagram.com/mkcekarur?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/in/mkce/overlay/about-this-profile/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BKFh1MtipRoKTilDovzSaTw%3D%3D" target="_blank" rel="noopener" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://x.com/KarurMkce?s=20" target="_blank" rel="noopener" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.facebook.com/share/1Bs9MmpMVv/" target="_blank" rel="noopener" title="Facebook"><i class="fab fa-facebook"></i></a>
                     </div>
                 </div>
             </div>
@@ -931,9 +1002,9 @@
                 <div class="footer-section" data-aos="fade-up" data-aos-delay="300">
                     <h4>Contact</h4>
                     <ul>
-                        <li><i class="fas fa-envelope"></i> nirmavora2k26@college.edu</li>
-                        <li><i class="fas fa-phone"></i> +91 98765 43210</li>
-                        <li><i class="fas fa-map-marker-alt"></i> [Your College Name]</li>
+                        <li><i class="fas fa-envelope"></i> <a href="mailto:nirmavora2k26@gmail.com">nirmavora2k26@gmail.com</a></li>
+                        <li><i class="fas fa-phone"></i> <a href="tel:+919962531002">+91 99625 31002</a></li>
+                        <li><i class="fas fa-globe"></i> <a href="https://mkce.ac.in" target="_blank" rel="noopener">mkce.ac.in</a></li>
                     </ul>
                 </div>
             </div>
@@ -946,7 +1017,7 @@
     </footer>
 
     <!-- Scroll to Top Button -->
-    <button id="scrollTopBtn" class="scroll-top-btn">
+    <button id="scrollTopBtn" class="scroll-top-btn" aria-label="Scroll to top" title="Scroll to top">
         <i class="fas fa-arrow-up"></i>
     </button>
 
