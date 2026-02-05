@@ -1,0 +1,81 @@
+# NIRMAVORA 2K26 - Git Ignore File
+
+# Operating System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.sublime-project
+.sublime-workspace
+
+# Node Modules (if you add Node.js later)
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# Build Files
+dist/
+build/
+.cache/
+
+# Environment Variables
+.env
+.env.local
+.env.production
+
+# Logs
+logs/
+*.log
+
+# Temporary Files
+tmp/
+temp/
+*.tmp
+
+# Backup Files
+*.bak
+*.backup
+*-backup.*
+
+# Large Media Files (uncomment if not using)
+# assets/videos/
+# *.mp4
+# *.mov
+
+# Personal Notes (add your own)
+TODO.txt
+NOTES.md
+personal/
+
+# Database Files (for future backend)
+*.db
+*.sqlite
+*.sql
+
+# Python (for future Flask integration)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Keep important empty folders
+!assets/images/.gitkeep
+!assets/icons/.gitkeep
